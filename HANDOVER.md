@@ -4,6 +4,13 @@
 
 ---
 
+## State as of 2026-12-01 (/brands: three more brands)
+
+Built on `preview/brands-more-brands`. If you are reading this on `main` it is live; on the branch it is not live until Adam says "merge".
+
+- `/brands` now has six cards in this order: Kliks Digital, Pupcases, Ad Junkie, Occasionly, Magniscan, MadStamp. The copy of the three new cards (Pupcases, Ad Junkie at `adjunkies.co`, MadStamp at `madstamp.com.au`) is Adam's, verbatim, using the same `.brand-card` markup as the others (no logos, no bullets). The meta description and `og:description` now name all five own brands. The title and intro paragraph are unchanged. The grid needed no CSS change: four or more cards already switch it to two columns (three rows with six), and it is one column under 900px.
+- The Occasionly card links straight to `https://www.occasionly.app/` (Adam's call), because `https://occasionly.app` answers 308 to that address. The link text stays "Visit occasionly.app".
+
 ## State as of 2026-11-22 (The Copper Mill case study)
 
 Built on `preview/case-study-copper-mill`. If you are reading this on `main` it is live; on the branch it is not live until Adam says "merge".
