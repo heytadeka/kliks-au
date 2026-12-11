@@ -390,7 +390,7 @@
       text-transform: uppercase;
       color: var(--muted);
     }
-    .nowrap { white-space: nowrap; }
+    .nowrap, a[href^="tel:"] { white-space: nowrap; }
     .price { font-family: 'Clash Display', sans-serif; font-size: clamp(28px, 3vw, 36px); font-weight: 700; line-height: 1.1; margin-bottom: 14px; }
 
     /* FAQ */
@@ -462,7 +462,7 @@
 
 <div class="bg-glow"></div>
 
-<nav class="site-nav">
+<nav class="site-nav" aria-label="Main">
   <div class="nav-inner">
     <a href="/" class="logo">KLIKS<span>.</span></a>
     <a href="/" class="nav-back">← Back to site</a>
