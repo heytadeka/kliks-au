@@ -4,6 +4,17 @@
 
 ---
 
+## State as of 2026-12-11 (Inner West location page)
+
+Built on `preview/inner-west-page`. If you are reading this on `main` it is live; on the branch it is not live until Adam says "merge".
+
+- **The page:** `/shopify-expert-sydney-inner-west` (file `shopify-expert-sydney-inner-west.html`, kliks.com.au only: no kliks.hu copy, no hreflang). Aimed at "Shopify expert Newtown / Erskineville / Inner West" searches from people and AI assistants. Every section is written to be quoted on its own. Only facts Adam confirmed, or that are on the live `/case-studies` and `/brands` pages, are used. No home suburb and no street address anywhere.
+- **Schema is generated, not hand-kept:** `node scripts/sync-faq-jsonld.mjs` rebuilds the FAQPage JSON-LD from the visible FAQ (between the `faq:start` and `faq:end` comments) and the `areaServed` list from the `<span class="area">` suburbs. Run it after editing either, and `node scripts/sync-faq-jsonld.mjs --check` to verify (exit 1 if out of date). Keep each FAQ answer in a single `<p>`. Business details (phone, email, sameAs, priceRange) live in the `schema-main` script and are edited by hand.
+- **Entity:** the ProfessionalService node reuses `https://kliks.com.au/#organization` and the founder reuses `#adam-nagy`, so Google merges it with the homepage graph. Its sameAs is the five profiles Adam confirmed (Instagram, YouTube, TikTok `@kliks.digital`, Facebook `kliksagency`, and the Google Business Profile share link). The homepage Organization still lists Instagram and TikTok `@theadjunkie` only; the two are not aligned yet (Adam's call).
+- **TODOs left in the page source:** (1) the billing period for "ads management plus content from $2,500" is not confirmed, so no period is shown; (2) there is no services page or about page to link to.
+- **Footer link not added yet:** `preview/brands-footer-links` edits the same footers on 16 pages (inserts "Kliks brands" right after "Privacy Policy") and already conflicts with `main` in `brands.html`, `case-studies.html`, `index.html` and `privacy.html`. Adam asked to hear about that before any footer is touched, so no existing footer was edited. Safe way when approved: add the new link after the last existing link in each footer, one line away from the brands-footer-links insertion.
+- **Not changed:** `check-redirects.sh` still runs 50 checks; the new page is checked separately.
+
 ## State as of 2026-12-01 (/brands: three more brands)
 
 Built on `preview/brands-more-brands`. If you are reading this on `main` it is live; on the branch it is not live until Adam says "merge".
