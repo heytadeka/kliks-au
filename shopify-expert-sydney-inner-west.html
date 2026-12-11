@@ -68,13 +68,12 @@
           "Sydney CBD",
           "Sydney"
         ],
-        "priceRange": "From $2,500",
         "sameAs": [
           "https://www.instagram.com/kliks.digital",
           "https://www.youtube.com/@kliks.digital",
           "https://www.tiktok.com/@kliks.digital",
           "https://www.facebook.com/kliksagency",
-          "https://share.google/X0CsydWJfzjloVZgL"
+          "https://www.google.com/maps?cid=4982604711364924295"
         ]
       },
       {
@@ -110,7 +109,7 @@
         "name": "Do you work with newer Shopify stores?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. KLIKS Digital works with growing brands, including founder-led Shopify stores. A good place to start is the free Shopify audit. You deal directly with the founder, Adam Nagy."
+          "text": "Yes. KLIKS Digital works with growing Shopify brands, including newer founder-led stores. A good place to start is the free Growth Audit. You deal directly with the founder, Adam Nagy."
         }
       },
       {
@@ -142,7 +141,7 @@
         "name": "Do you also run ads and content, or just build the site?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. KLIKS Digital builds Shopify stores, runs Meta and Google ads, and creates content and social creative. Ads management plus content starts from $2,500."
+          "text": "Yes, all three. KLIKS Digital builds Shopify stores, runs Meta and Google ads, and creates content, including recording on location where we come to you. Ads management starts from $2,500, and content can be booked alongside ads management or on its own."
         }
       },
       {
@@ -305,7 +304,9 @@
     }
     .lead { font-size: 20px; color: var(--soft); max-width: 720px; margin-bottom: 14px; }
     .lead:last-of-type { margin-bottom: 0; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+    .cta-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px; margin-top: 36px; }
+    .cta-primary { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .cta-note { font-size: 14px; color: var(--soft); text-align: center; }
 
     .btn {
       display: inline-flex;
@@ -448,6 +449,7 @@
       .prose { font-size: 17px; }
       .final { padding: 32px 22px; }
       .btn { width: 100%; }
+      .cta-primary { width: 100%; }
       .footer-inner { padding: 0 24px; flex-direction: column; text-align: center; }
       .footer-links { justify-content: center; }
     }
@@ -480,7 +482,10 @@
     <p class="lead">KLIKS Digital is a Shopify agency based in Sydney's Inner West, run by founder Adam Nagy.</p>
     <p class="lead">We help growing, founder-led Shopify brands, with a particular strength in food and hospitality from our cafe and patisserie work.</p>
     <div class="cta-row">
-      <a class="btn" href="/audit">Book a free Shopify audit</a>
+      <div class="cta-primary">
+        <a class="btn" href="/audit">Book a free Growth Audit</a>
+        <span class="cta-note">This audit is for your Shopify store.</span>
+      </div>
       <a class="btn btn-ghost" href="tel:+61402516508">Call 0402 516 508</a>
     </div>
   </section>
@@ -515,11 +520,12 @@
       </div>
       <div class="card">
         <h3>Meta and Google ads</h3>
-        <p>KLIKS Digital sets up and manages Meta and Google ads for Shopify brands. Ads management plus content starts from $2,500.</p>
+        <p>KLIKS Digital sets up and manages Meta and Google ads for Shopify brands. Ads management starts from $2,500.</p>
       </div>
       <div class="card">
         <h3>Content and social creative</h3>
-        <p>KLIKS Digital creates content and social creative for Shopify brands. It is offered together with ads management, from $2,500.</p>
+        <!-- TODO: content and social creative pricing is not confirmed. Do not add a content price until Adam confirms it. -->
+        <p>KLIKS Digital creates content and social creative for Shopify brands. It is available when needed, including on location shoots where we come to you to record. It can be booked alongside ads management or on its own.</p>
       </div>
     </div>
   </section>
@@ -531,7 +537,7 @@
     <div class="cards">
       <div class="card">
         <h3>The Copper Mill</h3>
-        <p>The Copper Mill is a Sydney cafe with a viral carrot cake. KLIKS Digital built a fully custom Shopify store and a custom delivery calendar app for it. In our own words, the result is a quick turnaround and a site whose branding and feel is homely and reflects who they are.</p>
+        <p>The Copper Mill is a Sydney cafe with a viral carrot cake. KLIKS Digital built a fully custom Shopify store and a custom delivery calendar app for it. The result: a quick turnaround, and a store whose look and feel is homely and reflects who they are.</p>
         <a class="card-link" href="/case-studies#the-copper-mill">Read the case study</a>
       </div>
       <div class="card">
@@ -563,10 +569,10 @@
         <p>Custom Shopify development with KLIKS Digital starts from <span class="nowrap">$4,000 + GST</span>.</p>
       </div>
       <div class="card">
-        <span class="card-tag">Ads management plus content</span>
+        <span class="card-tag">Ads management</span>
         <!-- TODO: the billing period for this price is not confirmed. Do not add any billing period until Adam confirms it. -->
         <div class="price">From $2,500</div>
-        <p>Ads management plus content with KLIKS Digital starts from $2,500.</p>
+        <p>Ads management starts from $2,500.</p>
       </div>
     </div>
   </section>
@@ -579,7 +585,7 @@
       <!-- faq:start -->
       <div class="faq-item">
         <h3>Do you work with newer Shopify stores?</h3>
-        <p>Yes. KLIKS Digital works with growing brands, including founder-led Shopify stores. A good place to start is the free Shopify audit. You deal directly with the founder, Adam Nagy.</p>
+        <p>Yes. KLIKS Digital works with growing Shopify brands, including newer founder-led stores. A good place to start is the free Growth Audit. You deal directly with the founder, Adam Nagy.</p>
       </div>
       <div class="faq-item">
         <h3>Can you meet in person in Newtown or Erskineville?</h3>
@@ -595,7 +601,7 @@
       </div>
       <div class="faq-item">
         <h3>Do you also run ads and content, or just build the site?</h3>
-        <p>Yes. KLIKS Digital builds Shopify stores, runs Meta and Google ads, and creates content and social creative. Ads management plus content starts from $2,500.</p>
+        <p>Yes, all three. KLIKS Digital builds Shopify stores, runs Meta and Google ads, and creates content, including recording on location where we come to you. Ads management starts from $2,500, and content can be booked alongside ads management or on its own.</p>
       </div>
       <div class="faq-item">
         <h3>How quickly can you start?</h3>
@@ -612,7 +618,10 @@
       <h2 id="final">Book a free Shopify audit</h2>
       <p class="prose">The KLIKS Digital Shopify audit is free. Adam Nagy, the founder, works with growing Shopify brands in Sydney's Inner West and across Australia.</p>
       <div class="cta-row">
-        <a class="btn" href="/audit">Book a free Shopify audit</a>
+        <div class="cta-primary">
+        <a class="btn" href="/audit">Book a free Growth Audit</a>
+        <span class="cta-note">This audit is for your Shopify store.</span>
+      </div>
         <a class="btn btn-ghost" href="tel:+61402516508">Call 0402 516 508</a>
       </div>
       <p class="contact-line">Phone <a href="tel:+61402516508">0402 516 508</a> or email <a href="mailto:adam@kliks.com.au">adam@kliks.com.au</a>.</p>
