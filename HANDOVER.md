@@ -4,6 +4,16 @@
 
 ---
 
+## State as of 2026-12-18 (/terms and the Content Publisher privacy section)
+
+- **Pages:** `terms.html` (`/terms`) is new and copies the layout of `privacy.html`. `/privacy` has a new section 05, anchor `#content-publisher`, for the Kliks Content Publisher tool. Both exist for the TikTok, Google/YouTube and Meta API reviews, so keep those URLs stable.
+- **Wording that reviewers look for:** the Google API Services User Data Policy sentence must stay word for word. The YouTube rules also need the links to the YouTube Terms of Service and Google Privacy Policy, the statement that using the tool means agreeing to YouTube's terms, and the mention of YouTube API Services.
+- **Footers:** every footer that had a Privacy Policy link now has a Terms link beside it. Add both to any new page (including pages on unmerged branches). Client proposal pages, the Luke Wood pages, the audit report pages and `patisserie.html` have no Privacy Policy link and were left alone.
+- **Claims to keep true:** the privacy section says tokens are encrypted at rest on Cloudflare and uploads are deleted from R2 7 days after publishing. If the tool changes, change the page.
+- **ABN:** not on either page yet. Adam has not supplied the number.
+
+---
+
 ## State as of 2026-12-17 (/hooks lead magnet)
 
 Built on `preview/hooks-page`. If you are reading this on `main` it is live; on the branch it is not live until Adam says so.

@@ -273,6 +273,7 @@ export default function GrowthAuditPage() {
           </div>
           <div className="footer-center">
             <a href="/privacy.html">Privacy Policy</a>
+            <a href="/terms">Terms</a>
           </div>
         </div>
       </footer>
