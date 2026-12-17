@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="/kliks-monogram-3A-solid.png">
+  <link rel="apple-touch-icon" href="/kliks-monogram-3A-solid.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Check your inbox | Kliks Digital</title>
+  <meta name="robots" content="noindex, follow">
+
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-57YSHYNH26"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-57YSHYNH26');
+  </script>
+
+  <!-- Facebook Pixel (PageView only: the Lead event fires on the form submit, not here) -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);
+  }(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1875112903440305');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1875112903440305&ev=PageView&noscript=1"/></noscript>
+  <!-- End Facebook Pixel -->
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --purple: #644bff;
+      --orange: #ff4315;
+      --orange-dark: #c42f08;
+      --bg: #0e0d1a;
+      --bg2: #1a1828;
+      --white: #ffffff;
+      --muted: rgba(255,255,255,0.55);
+      --soft: rgba(255,255,255,0.75);
+    }
+
+    body { background: var(--bg); color: var(--white); font-family: 'Satoshi', sans-serif; font-size: 16px; line-height: 1.6; overflow-x: hidden; min-height: 100vh; display: flex; flex-direction: column; }
+
+    /* Grain */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      pointer-events: none;
+      opacity: 0.09;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
+      background-size: 128px 128px;
+    }
+
+    .bg-glow { position: fixed; top: -200px; left: 50%; transform: translateX(-50%); width: 900px; height: 700px; background: radial-gradient(circle, rgba(100,75,255,0.18) 0%, transparent 70%); pointer-events: none; z-index: 0; }
+
+    h1, h2 { font-family: 'Clash Display', sans-serif; font-weight: 700; letter-spacing: 0.01em; line-height: 1.18; }
+    a { color: var(--white); }
+    a:focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
+
+    .container { max-width: 720px; width: 100%; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+
+    .site-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(14,13,26,0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.05); }
+    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 48px; height: 72px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: 'Clash Display', sans-serif; font-size: 22px; font-weight: 700; color: var(--white); text-decoration: none; letter-spacing: -0.5px; }
+    .logo span { color: var(--orange); }
+    .nav-back { font-size: 14px; color: var(--muted); text-decoration: none; }
+    .nav-back:hover { color: var(--white); }
+
+    main { flex: 1; padding: 132px 0 72px; }
+    h1 { font-size: clamp(34px, 5vw, 54px); margin-bottom: 18px; }
+    .lead { font-size: 18px; color: var(--soft); margin-bottom: 40px; }
+
+    .wait { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); border-radius: 20px; padding: 28px 26px; margin-bottom: 40px; }
+    .wait h2 { font-size: 22px; margin-bottom: 12px; }
+    .wait a { font-weight: 600; font-size: 17px; text-decoration: none; border-bottom: 1px solid var(--orange); padding-bottom: 2px; }
+    .wait a:hover { color: var(--orange); }
+
+    .audit-cta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; border-top: 1px solid rgba(255,255,255,0.07); padding-top: 32px; }
+    .audit-cta p { font-family: 'Clash Display', sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 14px 32px; background: var(--orange); color: var(--white); border: 1px solid var(--orange); border-radius: 100px; font-weight: 700; font-size: 16px; text-decoration: none; transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease; }
+    .btn:hover { background: var(--orange-dark); border-color: var(--orange-dark); transform: translateY(-2px); }
+
+    footer { border-top: 1px solid rgba(255,255,255,0.06); padding: 36px 0; position: relative; z-index: 1; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 48px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    .footer-copy { font-size: 13px; color: var(--muted); }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 13px; color: var(--muted); text-decoration: none; }
+    .footer-links a:hover { color: var(--white); }
+
+    @media (max-width: 900px) {
+      .nav-inner { padding: 0 24px; height: 56px; }
+      main { padding: 96px 0 56px; }
+      .audit-cta { flex-direction: column; text-align: center; }
+      .footer-inner { padding: 0 24px; flex-direction: column; text-align: center; }
+    }
+    @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }
+  </style>
+</head>
+<body>
+
+<div class="bg-glow"></div>
+
+<nav class="site-nav" aria-label="Main">
+  <div class="nav-inner">
+    <a href="/" class="logo">KLIKS<span>.</span></a>
+    <a href="/" class="nav-back">← Back to site</a>
+  </div>
+</nav>
+
+<main>
+  <div class="container">
+    <h1>Check your inbox.</h1>
+    <p class="lead">The 50 hooks are on their way from adam@kliks.com.au. Not there in 5 minutes? Check your Promotions or Spam folder.</p>
+
+    <div class="wait">
+      <h2>While you wait</h2>
+      <a href="https://www.instagram.com/kliks.digital" target="_blank" rel="noopener">Watch Hook Lab: 3 new breakdowns a week</a>
+    </div>
+
+    <div class="audit-cta">
+      <p>Want the views to turn into orders?</p>
+      <a class="btn" href="/audit">Get a free growth audit</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-copy">&copy; 2026 Kliks Digital. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/">Back to site</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

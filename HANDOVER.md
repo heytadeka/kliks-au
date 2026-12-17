@@ -4,6 +4,18 @@
 
 ---
 
+## State as of 2026-12-17 (/hooks lead magnet)
+
+Built on `preview/hooks-page`. If you are reading this on `main` it is live; on the branch it is not live until Adam says so.
+
+- **Pages:** `hooks.html` (`/hooks`, two forms) and `hooks/thanks.html` (`/hooks/thanks`, noindex, not in the sitemap). The homepage footer has a "Free hook pack" link; other pages have their own footers and do not. There is no `/hook-lab` page, so there is no banner and the thanks page links to Instagram.
+- **The PDF:** `public/downloads/hook-lab-library-50-hooks.pdf`, served at `/downloads/hook-lab-library-50-hooks.pdf` with `X-Robots-Tag: noindex`. The Klaviyo welcome email links to that exact URL, so never move or rename it. No page links to it. The source is outside the repo (`KLIKS creatives/HOOK LAB/06 Hook pack/`). This GitHub repo is public, so the file can also be found there.
+- **vercel.json:** legacy `builds` only deploys what is listed, so there are new entries for `hooks/*.html`, `hooks-*.webp`, `hooks-og.jpg` and `public/downloads/*.pdf`, plus routes for `/hooks/thanks` and `/downloads/*`. A new image type or folder needs its own entry.
+- **Klaviyo:** the browser posts to the Client Subscriptions API (public company ID `QNNHsN`, revision `2026-10-15`) and subscribes to list `TWRrUg`. Profile properties: `source`, `lead_magnet`, `utm_source`, `utm_medium`, `utm_campaign`, `utm_content` (UTMs are kept in `sessionStorage` under `kliks_hooks_utm`). Success is a 202. The welcome flow `WWtUrF` was still **draft** on 2026-12-17: no email goes out until Adam sets it Live.
+- **Tracking:** on a successful submit only, Meta Pixel `Lead` (`content_name: "Hook Lab Library"`) and GA4 `generate_lead` (`lead_magnet: "hook_lab_library"`, `form_position: "hero" | "bottom"`). The thanks page sends PageView only. The site has no consent banner, so these load like on every other page. No Conversions API call and no Google Ads conversion (not asked for).
+
+---
+
 ## State as of 2026-12-01 (/brands: three more brands)
 
 Built on `preview/brands-more-brands`. If you are reading this on `main` it is live; on the branch it is not live until Adam says "merge".
