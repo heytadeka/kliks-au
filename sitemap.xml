@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kliks.com.au/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://kliks.com.au/ad-junkies</loc>
@@ -63,6 +63,10 @@
   <url>
     <loc>https://kliks.com.au/case-studies</loc>
     <lastmod>2026-11-22</lastmod>
+  </url>
+  <url>
+    <loc>https://kliks.com.au/hooks</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://kliks.com.au/patisserie</loc>
